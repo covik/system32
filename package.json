@@ -29,7 +29,7 @@
 		"@commitlint/cli": "21.3.0",
 		"@commitlint/config-conventional": "21.3.0",
 		"husky": "9.1.7",
-		"turbo": "2.11.13"
+		"turbo": "2.11.14"
 	},
 	"resolutions": {
 		"ajv": "8.20.0",
