@@ -206,8 +206,8 @@ importers:
   projects/belibrk:
     dependencies:
       '@pulumi/cloudflare':
-        specifier: 6.24.0
-        version: 6.24.0(typescript@7.0.2)
+        specifier: 6.25.0
+        version: 6.25.0(typescript@7.0.2)
       '@pulumi/pulumi':
         specifier: 3.279.0
         version: 3.279.0(typescript@7.0.2)
@@ -225,8 +225,8 @@ importers:
   projects/cromanjonac:
     dependencies:
       '@pulumi/cloudflare':
-        specifier: 6.24.0
-        version: 6.24.0(typescript@7.0.2)
+        specifier: 6.25.0
+        version: 6.25.0(typescript@7.0.2)
       '@pulumi/digitalocean':
         specifier: 4.86.0
         version: 4.86.0(typescript@7.0.2)
@@ -256,8 +256,8 @@ importers:
   projects/luigitrans:
     dependencies:
       '@pulumi/cloudflare':
-        specifier: 6.24.0
-        version: 6.24.0(typescript@7.0.2)
+        specifier: 6.25.0
+        version: 6.25.0(typescript@7.0.2)
       '@pulumi/pulumi':
         specifier: 3.279.0
         version: 3.279.0(typescript@7.0.2)
@@ -275,8 +275,8 @@ importers:
   projects/zarafleet:
     dependencies:
       '@pulumi/cloudflare':
-        specifier: 6.24.0
-        version: 6.24.0(typescript@7.0.2)
+        specifier: 6.25.0
+        version: 6.25.0(typescript@7.0.2)
       '@pulumi/pulumi':
         specifier: 3.279.0
         version: 3.279.0(typescript@7.0.2)
@@ -294,8 +294,8 @@ importers:
   projects/zarapromet:
     dependencies:
       '@pulumi/cloudflare':
-        specifier: 6.24.0
-        version: 6.24.0(typescript@7.0.2)
+        specifier: 6.25.0
+        version: 6.25.0(typescript@7.0.2)
       '@pulumi/pulumi':
         specifier: 3.279.0
         version: 3.279.0(typescript@7.0.2)
@@ -640,8 +640,8 @@ packages:
   '@protobufjs/utf8@1.1.2':
     resolution: {integrity: sha512-b1UQwcEZ4yCnMCD8DAL1VlbvBJE9/IX4FTIp7BG1xYpf29SLazLSrqUkj4w7Y5y7cCVP6E5tcqqcI0xemPkHug==}
 
-  '@pulumi/cloudflare@6.24.0':
-    resolution: {integrity: sha512-UsgQbHLExQgIFLoGjACgpTeRp359khU6wCNyQ7CNqK6hzgRgyOWKRXg1GqZYOKLEXmA/nKv32p+2S3gM0Va1Vg==}
+  '@pulumi/cloudflare@6.25.0':
+    resolution: {integrity: sha512-5hhE7GqskZD0gXAPpFehRDiJlFE6DBhjrb2b2YdpUEPtt2hsOgITtWG5qg4CpX6UNcqkyjyZCumbgQ0REngtZw==}
 
   '@pulumi/digitalocean@4.86.0':
     resolution: {integrity: sha512-DS3C146vD+ye3OFjg6sOIHUCZvO+HKycaCcdzkDcGEK3i9nCu8oGh7uCG7dADNuBnKA/kxjs7ZpE2egoGEEjlw==}
@@ -1612,7 +1612,7 @@ snapshots:
 
   '@protobufjs/utf8@1.1.2': {}
 
-  '@pulumi/cloudflare@6.24.0(typescript@7.0.2)':
+  '@pulumi/cloudflare@6.25.0(typescript@7.0.2)':
     dependencies:
       '@pulumi/pulumi': 3.279.0(typescript@7.0.2)
     transitivePeerDependencies:
