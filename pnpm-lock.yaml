@@ -228,8 +228,8 @@ importers:
         specifier: 6.25.0
         version: 6.25.0(typescript@7.0.2)
       '@pulumi/digitalocean':
-        specifier: 4.86.0
-        version: 4.86.0(typescript@7.0.2)
+        specifier: 4.87.0
+        version: 4.87.0(typescript@7.0.2)
       '@pulumi/kubernetes':
         specifier: 4.35.1
         version: 4.35.1(typescript@7.0.2)
@@ -643,8 +643,8 @@ packages:
   '@pulumi/cloudflare@6.25.0':
     resolution: {integrity: sha512-5hhE7GqskZD0gXAPpFehRDiJlFE6DBhjrb2b2YdpUEPtt2hsOgITtWG5qg4CpX6UNcqkyjyZCumbgQ0REngtZw==}
 
-  '@pulumi/digitalocean@4.86.0':
-    resolution: {integrity: sha512-DS3C146vD+ye3OFjg6sOIHUCZvO+HKycaCcdzkDcGEK3i9nCu8oGh7uCG7dADNuBnKA/kxjs7ZpE2egoGEEjlw==}
+  '@pulumi/digitalocean@4.87.0':
+    resolution: {integrity: sha512-sgVFwjxPb2gLZbedgxmeyzoQYMKC15snyfcIqRl+s/vM93VbsB6wW6YJQ9vKGznAr1HM+LT1wFXJLnYOt/Va+Q==}
 
   '@pulumi/kubernetes@4.35.1':
     resolution: {integrity: sha512-OZvWfWf5IOlyk86+ylRDcs3kM0hsUMor+bbRX8ZFAg1skerN2R/S7Xfm4KuE/a32XLlxXhGP2QcQBGhkrV07AA==}
@@ -1620,7 +1620,7 @@ snapshots:
       - ts-node
       - typescript
 
-  '@pulumi/digitalocean@4.86.0(typescript@7.0.2)':
+  '@pulumi/digitalocean@4.87.0(typescript@7.0.2)':
     dependencies:
       '@pulumi/pulumi': 3.280.0(typescript@7.0.2)
     transitivePeerDependencies:
