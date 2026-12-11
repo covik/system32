@@ -231,8 +231,8 @@ importers:
         specifier: 4.87.0
         version: 4.87.0(typescript@7.0.2)
       '@pulumi/kubernetes':
-        specifier: 4.35.1
-        version: 4.35.1(typescript@7.0.2)
+        specifier: 4.35.2
+        version: 4.35.2(typescript@7.0.2)
       '@pulumi/pulumi':
         specifier: 3.280.0
         version: 3.280.0(typescript@7.0.2)
@@ -646,8 +646,8 @@ packages:
   '@pulumi/digitalocean@4.87.0':
     resolution: {integrity: sha512-sgVFwjxPb2gLZbedgxmeyzoQYMKC15snyfcIqRl+s/vM93VbsB6wW6YJQ9vKGznAr1HM+LT1wFXJLnYOt/Va+Q==}
 
-  '@pulumi/kubernetes@4.35.1':
-    resolution: {integrity: sha512-OZvWfWf5IOlyk86+ylRDcs3kM0hsUMor+bbRX8ZFAg1skerN2R/S7Xfm4KuE/a32XLlxXhGP2QcQBGhkrV07AA==}
+  '@pulumi/kubernetes@4.35.2':
+    resolution: {integrity: sha512-yeyzQWCkCMorkO+seHvI/T3LMvNcOCmuVg+qVB1/szbQvO2BJ0KxUbAk7gtvGHomG5dAK5yqRGZjvWjHGBuOhg==}
 
   '@pulumi/pulumi@3.280.0':
     resolution: {integrity: sha512-pbY/etNqDail4iyjhPZKQ/M+VWtnmVEugPbHHgik48OPk0wBo1TDe2H7DilykYfKsMvCd2l02s29xWu7/Bnrcw==}
@@ -1628,7 +1628,7 @@ snapshots:
       - ts-node
       - typescript
 
-  '@pulumi/kubernetes@4.35.1(typescript@7.0.2)':
+  '@pulumi/kubernetes@4.35.2(typescript@7.0.2)':
     dependencies:
       '@pulumi/pulumi': 3.280.0(typescript@7.0.2)
       glob: 14.0.8
