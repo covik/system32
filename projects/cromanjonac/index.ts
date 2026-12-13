@@ -43,7 +43,7 @@ function resources(): unknown {
 
 	const kubernetes = new cluster.DigitalOceanCluster("kubernetes", {
 		name: "cromanjonac",
-		version: "1.34.1-do.5",
+		version: "1.34.13-do.1",
 		vmSize: "s-4vcpu-8gb",
 		nodePoolName: "engine",
 		nodePoolTags: [],
