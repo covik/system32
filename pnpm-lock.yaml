@@ -209,8 +209,8 @@ importers:
         specifier: 6.25.0
         version: 6.25.0(typescript@7.0.2)
       '@pulumi/pulumi':
-        specifier: 3.280.0
-        version: 3.280.0(typescript@7.0.2)
+        specifier: 3.281.0
+        version: 3.281.0(typescript@7.0.2)
     devDependencies:
       '@package/typescript-config':
         specifier: workspace:*
@@ -234,8 +234,8 @@ importers:
         specifier: 4.35.2
         version: 4.35.2(typescript@7.0.2)
       '@pulumi/pulumi':
-        specifier: 3.280.0
-        version: 3.280.0(typescript@7.0.2)
+        specifier: 3.281.0
+        version: 3.281.0(typescript@7.0.2)
       superstruct:
         specifier: 2.0.2
         version: 2.0.2
@@ -259,8 +259,8 @@ importers:
         specifier: 6.25.0
         version: 6.25.0(typescript@7.0.2)
       '@pulumi/pulumi':
-        specifier: 3.280.0
-        version: 3.280.0(typescript@7.0.2)
+        specifier: 3.281.0
+        version: 3.281.0(typescript@7.0.2)
     devDependencies:
       '@package/typescript-config':
         specifier: workspace:*
@@ -278,8 +278,8 @@ importers:
         specifier: 6.25.0
         version: 6.25.0(typescript@7.0.2)
       '@pulumi/pulumi':
-        specifier: 3.280.0
-        version: 3.280.0(typescript@7.0.2)
+        specifier: 3.281.0
+        version: 3.281.0(typescript@7.0.2)
     devDependencies:
       '@package/typescript-config':
         specifier: workspace:*
@@ -297,8 +297,8 @@ importers:
         specifier: 6.25.0
         version: 6.25.0(typescript@7.0.2)
       '@pulumi/pulumi':
-        specifier: 3.280.0
-        version: 3.280.0(typescript@7.0.2)
+        specifier: 3.281.0
+        version: 3.281.0(typescript@7.0.2)
     devDependencies:
       '@package/typescript-config':
         specifier: workspace:*
@@ -649,8 +649,8 @@ packages:
   '@pulumi/kubernetes@4.35.2':
     resolution: {integrity: sha512-yeyzQWCkCMorkO+seHvI/T3LMvNcOCmuVg+qVB1/szbQvO2BJ0KxUbAk7gtvGHomG5dAK5yqRGZjvWjHGBuOhg==}
 
-  '@pulumi/pulumi@3.280.0':
-    resolution: {integrity: sha512-pbY/etNqDail4iyjhPZKQ/M+VWtnmVEugPbHHgik48OPk0wBo1TDe2H7DilykYfKsMvCd2l02s29xWu7/Bnrcw==}
+  '@pulumi/pulumi@3.281.0':
+    resolution: {integrity: sha512-dW0N0Iuv/4ucaxckt+9px1rYO1O+Xf43uNTqBk4Rc3ssKd6wfwoSMYOpg6JZ+Dp9tYFwStv18yf9c9hei8zPhA==}
     engines: {node: '>=22'}
     peerDependencies:
       ts-node: '>= 7.0.1 < 12'
@@ -1614,7 +1614,7 @@ snapshots:
 
   '@pulumi/cloudflare@6.25.0(typescript@7.0.2)':
     dependencies:
-      '@pulumi/pulumi': 3.280.0(typescript@7.0.2)
+      '@pulumi/pulumi': 3.281.0(typescript@7.0.2)
     transitivePeerDependencies:
       - supports-color
       - ts-node
@@ -1622,7 +1622,7 @@ snapshots:
 
   '@pulumi/digitalocean@4.87.0(typescript@7.0.2)':
     dependencies:
-      '@pulumi/pulumi': 3.280.0(typescript@7.0.2)
+      '@pulumi/pulumi': 3.281.0(typescript@7.0.2)
     transitivePeerDependencies:
       - supports-color
       - ts-node
@@ -1630,7 +1630,7 @@ snapshots:
 
   '@pulumi/kubernetes@4.35.2(typescript@7.0.2)':
     dependencies:
-      '@pulumi/pulumi': 3.280.0(typescript@7.0.2)
+      '@pulumi/pulumi': 3.281.0(typescript@7.0.2)
       glob: 14.0.8
       shell-quote: 1.12.0
     transitivePeerDependencies:
@@ -1638,7 +1638,7 @@ snapshots:
       - ts-node
       - typescript
 
-  '@pulumi/pulumi@3.280.0(typescript@7.0.2)':
+  '@pulumi/pulumi@3.281.0(typescript@7.0.2)':
     dependencies:
       '@grpc/grpc-js': 1.14.7
       '@logdna/tail-file': 2.2.0
