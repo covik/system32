@@ -38,7 +38,7 @@
 		"minimatch": "11.0.28",
 		"picomatch": "4.0.7",
 		"protobufjs": "8.8.1",
-		"shell-quote": "1.12.0",
+		"shell-quote": "1.12.1",
 		"typescript": "7.1.2",
 		"tar": "8.2.2"
 	},
