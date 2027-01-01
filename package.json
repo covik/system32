@@ -40,7 +40,7 @@
 		"protobufjs": "8.8.1",
 		"shell-quote": "1.12.1",
 		"typescript": "7.1.2",
-		"tar": "8.2.3"
+		"tar": "8.2.4"
 	},
 	"engines": {
 		"node": ">= 22",
